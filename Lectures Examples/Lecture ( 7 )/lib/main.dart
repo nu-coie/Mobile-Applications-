@@ -49,7 +49,7 @@ class _HomePageState extends State<HomePage> {
         final long = position.longitude;
         final lat = position.latitude;
 
-        http.Response response =await http.get(Uri.parse('https://api.openweathermap.org/data/2.5/weather?lat=$lat&lon=$long&appid=abe6f24f2d68edde13d556d363c0be58&units=metric'));
+        http.Response response =await http.get(Uri.parse('https://api.openweathermap.org/data/2.5/weather?lat=$lat&lon=$long&appid=________________&units=metric'));
 
         print(response.statusCode);
         if(response.statusCode == 200)
